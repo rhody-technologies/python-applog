@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Added
+
+- `docs/LOG_FORMAT.md`: the cross-language log record contract shared with
+  golang-applog and dart-applog, plus a test that pins the Python output to
+  its core fields.
+
 ## [0.2.0] - 2026-11-04
 
 ### Added

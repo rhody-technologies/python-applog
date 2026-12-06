@@ -74,6 +74,9 @@ for an application where `configure()` is called once in `main.py` while
   (`logger.exception(...)` or `exc_info=True`), with `type`, `message`,
   and a single-string `traceback`.
 
+The record shape is shared with the Go and Dart siblings; see
+[docs/LOG_FORMAT.md](docs/LOG_FORMAT.md) for the cross-language contract.
+
 ## Configuration
 
 `configure()` resolves every setting through the same precedence, lowest to
